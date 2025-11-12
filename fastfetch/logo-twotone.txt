@@ -1,0 +1,14 @@
+$1       rfffff    fffffr       
+$1     ffffffffffffffffff$2ff     
+$1     fffffffffffffffff$2fff     
+$1     fffff          f$2ffff     
+$1  ffffff              $2ffffff  
+$1ffffffr                $2fffffff
+$1ffffff                  $2ffffff
+$1ffffff                  $2ffffff
+$1rffffff                $2ffffffr
+  $1ffffff              $2ffffff  
+  $1   ffff$2r          rffff     
+   $1  fff$2ffffrmwrkffffffff     
+$1     ff$2ffffffffffffffffff     
+$2       rfffff    fffffr       
