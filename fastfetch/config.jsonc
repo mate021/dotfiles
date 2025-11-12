@@ -11,7 +11,8 @@
           "2": "blue"
       },
       "padding": {
-        "top": 3
+        "top": 3,
+        "bottom": 2
       }
     },
     "display": {
@@ -33,7 +34,11 @@
                 "host": "cyan"
             }
         },
-        "separator",
+        {
+            "type": "custom",
+            "format": "\u001b[34m──────────\u001b[0m",
+            "keyColor": "blue"
+        },	
         {
             "type": "host",
             "key": "",
